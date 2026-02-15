@@ -1,0 +1,61 @@
+[
+  {
+    "id": "bm-001",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+    "title": "MDN Web Docs — JavaScript",
+    "description": "The comprehensive JavaScript reference and learning resource from Mozilla.",
+    "tags": [
+      "javascript",
+      "documentation",
+      "learning"
+    ],
+    "createdAt": "2026-01-10T08:30:00.000Z"
+  },
+  {
+    "id": "bm-002",
+    "url": "https://react.dev",
+    "title": "React Official Documentation",
+    "description": "The official React documentation with guides, API reference, and tutorials.",
+    "tags": [
+      "react",
+      "frontend",
+      "javascript"
+    ],
+    "createdAt": "2026-01-15T14:20:00.000Z"
+  },
+  {
+    "id": "bm-003",
+    "url": "https://tailwindcss.com/docs",
+    "title": "Tailwind CSS Documentation",
+    "description": "Utility-first CSS framework documentation with examples and best practices.",
+    "tags": [
+      "css",
+      "tailwind",
+      "frontend"
+    ],
+    "createdAt": "2026-01-20T10:00:00.000Z"
+  },
+  {
+    "id": "bm-004",
+    "url": "https://github.com",
+    "title": "GitHub — Where the world builds software",
+    "description": "The complete developer platform to build, scale, and deliver secure software.",
+    "tags": [
+      "git",
+      "development"
+    ],
+    "createdAt": "2026-02-01T09:15:00.000Z"
+  },
+  {
+    "id": "bm-005",
+    "url": "https://nodejs.org/en/docs",
+    "title": "Node.js Documentation",
+    "description": "Official Node.js API documentation and getting started guides.",
+    "tags": [
+      "nodejs",
+      "backend",
+      "javascript"
+    ],
+    "createdAt": "2026-02-05T16:45:00.000Z"
+  }
+]
