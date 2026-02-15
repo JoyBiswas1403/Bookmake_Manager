@@ -200,7 +200,7 @@ curl -X POST http://localhost:3001/bookmarks \
 
 ## 🤖 AI Tools Used
 
-- **Gemini** — used for planning, code generation, scaffolding, debugging, and documentation.
+ **Gemini** — used for planning, code generation, scaffolding, debugging, and documentation.
 
 ---
 
